@@ -1,0 +1,11 @@
+{
+  "split": "stratified",
+  "epochs": 12,
+  "best_epoch": 12,
+  "best_val_macro_f1": 0.8071581196581198,
+  "test_accuracy": 0.8344827586206897,
+  "test_macro_f1": 0.7688054475056401,
+  "n_train": 672,
+  "n_val": 144,
+  "n_test": 145
+}

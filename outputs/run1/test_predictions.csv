@@ -1,0 +1,146 @@
+micrograph_id,path,label,pred_label,correct
+1,micrograph1.tif,pearlite,pearlite,True
+9,micrograph9.tif,carbide network,carbide network,True
+47,micrograph47.tif,carbide network,carbide network,True
+67,micrograph67.tif,spheroidite,spheroidite,True
+68,micrograph68.tif,spheroidite,spheroidite,True
+80,micrograph80.tif,carbide network,carbide network,True
+86,micrograph86.tif,carbide network,carbide network,True
+98,micrograph98.tif,spheroidite,pearlite + spheroidite,False
+99,micrograph99.tif,martensite / bainite,martensite / bainite,True
+111,micrograph111.tif,pearlite + spheroidite,pearlite + spheroidite,True
+121,micrograph121.tif,pearlite,pearlite,True
+168,micrograph168.tif,martensite / bainite,carbide network,False
+170,micrograph170.tif,spheroidite,spheroidite,True
+171,micrograph171.tif,spheroidite,spheroidite,True
+172,micrograph172.tif,spheroidite,spheroidite,True
+180,micrograph180.tif,pearlite,pearlite,True
+193,micrograph193.tif,pearlite + spheroidite,pearlite + spheroidite,True
+195,micrograph195.tif,spheroidite,spheroidite,True
+196,micrograph196.tif,spheroidite,spheroidite,True
+229,micrograph229.tif,carbide network,carbide network,True
+247,micrograph247.tif,pearlite,pearlite,True
+283,micrograph283.tif,spheroidite,spheroidite,True
+306,micrograph306.tif,carbide network,carbide network,True
+308,micrograph308.tif,spheroidite,pearlite + spheroidite,False
+314,micrograph314.tif,widmanstätten,spheroidite,False
+329,micrograph329.tif,pearlite,pearlite + widmanstätten,False
+352,micrograph352.tif,spheroidite,spheroidite,True
+354,micrograph354.tif,widmanstätten,widmanstätten,True
+368,micrograph368.tif,carbide network,carbide network,True
+376,micrograph376.tif,spheroidite,spheroidite,True
+380,micrograph380.tif,pearlite + spheroidite,pearlite + spheroidite,True
+402,micrograph402.tif,spheroidite,pearlite + widmanstätten,False
+403,micrograph403.tif,carbide network,carbide network,True
+408,micrograph408.tif,spheroidite,spheroidite,True
+418,micrograph418.tif,spheroidite,spheroidite,True
+419,micrograph419.tif,spheroidite,widmanstätten,False
+421,micrograph421.tif,carbide network,carbide network,True
+430,micrograph430.tif,spheroidite,spheroidite,True
+433,micrograph433.tif,widmanstätten,widmanstätten,True
+436,micrograph436.png,spheroidite,spheroidite,True
+443,micrograph443.tif,spheroidite,spheroidite,True
+466,micrograph466.tif,pearlite + spheroidite,spheroidite,False
+468,micrograph468.png,spheroidite,spheroidite,True
+470,micrograph470.tif,spheroidite,spheroidite,True
+481,micrograph481.tif,pearlite + spheroidite,pearlite + spheroidite,True
+483,micrograph483.tif,pearlite + spheroidite,pearlite + spheroidite,True
+487,micrograph487.tif,pearlite,pearlite + spheroidite,False
+490,micrograph490.tif,pearlite + widmanstätten,pearlite + widmanstätten,True
+492,micrograph492.tif,martensite / bainite,martensite / bainite,True
+523,micrograph523.tif,pearlite + widmanstätten,pearlite + widmanstätten,True
+535,micrograph535.tif,pearlite,pearlite,True
+546,micrograph546.tif,carbide network,carbide network,True
+553,micrograph553.tif,pearlite + widmanstätten,widmanstätten,False
+586,micrograph586.tif,widmanstätten,widmanstätten,True
+597,micrograph597.tif,carbide network,carbide network,True
+602,micrograph602.tif,pearlite + spheroidite,pearlite + spheroidite,True
+640,micrograph640.tif,widmanstätten,spheroidite,False
+644,micrograph644.tif,pearlite + spheroidite,pearlite + spheroidite,True
+660,micrograph660.tif,pearlite + spheroidite,pearlite + spheroidite,True
+664,micrograph664.tif,spheroidite,spheroidite,True
+670,micrograph670.tif,spheroidite,spheroidite,True
+677,micrograph677.tif,pearlite + spheroidite,pearlite + spheroidite,True
+702,micrograph702.tif,carbide network,carbide network,True
+708,micrograph708.tif,spheroidite,spheroidite,True
+721,micrograph721.tif,carbide network,carbide network,True
+725,micrograph725.tif,pearlite,pearlite,True
+736,micrograph736.tif,spheroidite,spheroidite,True
+738,micrograph738.tif,carbide network,carbide network,True
+744,micrograph744.tif,pearlite,pearlite,True
+749,micrograph749.tif,pearlite + spheroidite,widmanstätten,False
+768,micrograph768.tif,pearlite,pearlite,True
+806,micrograph806.tif,carbide network,carbide network,True
+815,micrograph815.tif,carbide network,carbide network,True
+820,micrograph820.tif,carbide network,carbide network,True
+828,micrograph828.tif,pearlite,pearlite,True
+831,micrograph831.tif,spheroidite,spheroidite,True
+843,micrograph843.tif,carbide network,pearlite + spheroidite,False
+858,micrograph858.tif,spheroidite,spheroidite,True
+862,micrograph862.tif,widmanstätten,widmanstätten,True
+866,micrograph866.tif,pearlite + spheroidite,pearlite,False
+873,micrograph873.tif,widmanstätten,widmanstätten,True
+883,micrograph883.tif,spheroidite,spheroidite,True
+889,micrograph889.tif,spheroidite,spheroidite,True
+905,micrograph905.tif,widmanstätten,spheroidite,False
+907,micrograph907.tif,spheroidite,spheroidite,True
+910,micrograph910.tif,pearlite + spheroidite,pearlite + spheroidite,True
+914,micrograph914.tif,spheroidite,spheroidite,True
+920,micrograph920.tif,pearlite,spheroidite,False
+921,micrograph921.tif,carbide network,carbide network,True
+936,micrograph936.tif,spheroidite,spheroidite,True
+949,micrograph949.tif,carbide network,carbide network,True
+1001,micrograph1001.tif,carbide network,carbide network,True
+1010,micrograph1010.tif,carbide network,carbide network,True
+1027,micrograph1027.tif,spheroidite,pearlite + spheroidite,False
+1031,micrograph1031.tif,spheroidite,spheroidite,True
+1033,micrograph1033.tif,pearlite + spheroidite,pearlite + spheroidite,True
+1058,micrograph1058.tif,spheroidite,spheroidite,True
+1092,micrograph1092.tif,spheroidite,spheroidite,True
+1129,micrograph1129.tif,widmanstätten,widmanstätten,True
+1146,micrograph1146.tif,spheroidite,spheroidite,True
+1173,micrograph1173.tif,spheroidite,spheroidite,True
+1174,micrograph1174.tif,martensite / bainite,martensite / bainite,True
+1182,micrograph1182.tif,carbide network,carbide network,True
+1185,micrograph1185.tif,spheroidite,spheroidite,True
+1201,micrograph1201.tif,spheroidite,carbide network,False
+1210,micrograph1210.tif,carbide network,carbide network,True
+1223,micrograph1223.tif,spheroidite,spheroidite,True
+1249,micrograph1249.tif,spheroidite,spheroidite,True
+1259,micrograph1259.tif,carbide network,carbide network,True
+1260,micrograph1260.tif,pearlite,pearlite,True
+1265,micrograph1265.tif,spheroidite,spheroidite,True
+1267,micrograph1267.tif,pearlite + widmanstätten,widmanstätten,False
+1274,micrograph1274.tif,carbide network,carbide network,True
+1280,micrograph1280.tif,spheroidite,widmanstätten,False
+1304,micrograph1304.tif,spheroidite,spheroidite,True
+1306,micrograph1306.tif,spheroidite,widmanstätten,False
+1311,micrograph1311.tif,widmanstätten,widmanstätten,True
+1316,micrograph1316.tif,martensite / bainite,martensite / bainite,True
+1338,micrograph1338.tif,pearlite,pearlite,True
+1376,micrograph1376.tif,pearlite,pearlite,True
+1384,micrograph1384.tif,pearlite,pearlite,True
+1385,micrograph1385.tif,spheroidite,spheroidite,True
+1420,micrograph1420.tif,carbide network,carbide network,True
+1440,micrograph1440.tif,spheroidite,spheroidite,True
+1452,micrograph1452.tif,pearlite,pearlite,True
+1485,micrograph1485.tif,carbide network,carbide network,True
+1487,micrograph1487.tif,carbide network,carbide network,True
+1506,micrograph1506.tif,spheroidite,spheroidite,True
+1509,micrograph1509.tif,pearlite,pearlite,True
+1517,micrograph1517.tif,spheroidite,spheroidite,True
+1521,micrograph1521.tif,spheroidite,carbide network,False
+1525,micrograph1525.tif,pearlite + spheroidite,pearlite + spheroidite,True
+1540,micrograph1540.tif,pearlite,pearlite,True
+1551,micrograph1551.tif,widmanstätten,widmanstätten,True
+1552,micrograph1552.tif,martensite / bainite,carbide network,False
+1556,micrograph1556.tif,spheroidite,spheroidite,True
+1571,micrograph1571.png,spheroidite,spheroidite,True
+1582,micrograph1582.tif,pearlite + spheroidite,pearlite + spheroidite,True
+1586,micrograph1586.tif,widmanstätten,widmanstätten,True
+1593,micrograph1593.tif,carbide network,carbide network,True
+1608,micrograph1608.tif,spheroidite,widmanstätten,False
+1627,micrograph1627.tif,carbide network,carbide network,True
+1645,micrograph1645.tif,spheroidite,spheroidite,True
+1719,micrograph1719.tif,carbide network,carbide network,True
+1720,micrograph1720.tif,spheroidite,spheroidite,True

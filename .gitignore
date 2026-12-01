@@ -1,0 +1,16 @@
+# Data (downloaded from NIST, never committed)
+data/
+*.zip
+*.sqlite
+*.sqlite3
+# Outputs
+outputs/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Notebooks checkpoints
+.ipynb_checkpoints/
+# OS
+.DS_Store
