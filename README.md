@@ -74,7 +74,13 @@ spheroidite ↔ Widmanstätten (7 of 24 test errors).
 `src/train.py` is the canonical training script (same recipe as notebook 03,
 plus a `--split grouped` mode); `src/load_data.py` reads the labels from
 `microstructures.sqlite`. See `docs/model-card.md` for the full model card
-and `data/README.md` for data provenance.
+and `data/README.md` for data provenance. Training curves and the confusion
+matrix are in `figures/*.svg` (plotted from `outputs/run1/` and
+`outputs/run_grouped/`); per-run tables are in `outputs/`.
+
+> **Checkpoint:** the trained weights (`best_model.pt`, 44.8 MB) are **not
+> stored in this repo** — retrain with the command below (seed 42) to
+> reproduce the headline numbers.
 
 ## Reproduce
 

@@ -3,8 +3,10 @@ data/
 *.zip
 *.sqlite
 *.sqlite3
-# Outputs
-outputs/
+# Model checkpoints are NOT committed (best_model.pt is 44.8 MB; retrain with
+# `python src/train.py --epochs 12 --out outputs/run1` instead).
+*.pt
+# Result tables in outputs/ ARE committed (history, summaries, predictions).
 # Python
 __pycache__/
 *.pyc

@@ -6,7 +6,12 @@ Micrographs" (Hecht et al. 2017), https://materialsdata.nist.gov/handle/11256/94
 **Papers:** DeCost et al., *Integr. Mater. Manuf. Innov.* 6, 197–205 (2017),
 DOI 10.1007/s40192-017-0097-0; DeCost, Francis & Holm, arXiv:1702.01117.
 
-## Files in this folder (not committed to git)
+## Files in this folder (local download only — NOT committed to git)
+
+Only this README is committed to the repo. The files below exist solely in
+a local `data/` folder after you download them (see "How the files were
+obtained"); `data/` is gitignored, so none of them appear on GitHub. If you
+clone this repo, `data/` starts empty except for this README.
 
 - `micrographs.zip` (269,726,289 bytes) — the 961 SEM micrograph files,
   extracted to `micrographs/` (915 TIF + 46 PNG, all 645×522 px, grayscale).
@@ -14,8 +19,12 @@ DOI 10.1007/s40192-017-0097-0; DeCost, Francis & Holm, arXiv:1702.01117.
   The 7-class label is `micrograph.primary_microconstituent`; the annealing
   schedule is in the `sample` table, joined on `sample_key`.
 - `models.py` — the SQLAlchemy model from the original project (reference only).
-- `README_nist.md`, `download.sh`, `nist_archived.html` — the item's own
-  documentation, kept for provenance.
+- `README_nist.md`, `download.sh`, `nist_archived.html`, `item.html`,
+  `item_full.html` — the item's own documentation and download pages, kept
+  for provenance. `download.sh` is the item's original download script
+  (targets the old NIST DSpace URLs); the files actually in this folder
+  were fetched from the Internet Archive snapshot instead, as described
+  below. `nist_archived.html` is the archived item page.
 
 ## How the files were obtained
 

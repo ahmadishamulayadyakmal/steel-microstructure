@@ -12,12 +12,19 @@ microconstituents.
 - **Split (headline):** stratified 70/15/15 by image, seed 42 —
   train 672 / val 144 / test 145.
 - **Loss:** cross-entropy with inverse-frequency class weights
-  (spheroidite 0.38 … pearlite+widmanstätten 5.18).
+  (spheroidite 0.37, carbide network 0.65, pearlite 1.12,
+  pearlite+spheroidite 1.28, widmanstätten 1.68,
+  pearlite+widmanstätten 5.05, martensite/bainite 3.84 — from Notebook 03
+  output; weights are `n_train / (7 · n_class)` on the training split).
 - **Augmentation:** horizontal/vertical flips, 90° rotations (micrographs are
   orientation-invariant).
 - **Optimiser:** AdamW, lr 1e-3, weight decay 1e-4, cosine annealing, 12
   epochs, batch 32. Hardware: Colab Tesla T4.
 - **Checkpoint selection:** best val macro-F1 (epoch 12, 0.807).
+- **Checkpoint:** the trained weights (`best_model.pt`, 44.8 MB) are **not
+  stored in this repo** — no release artifact is attached. Retrain with
+  `python src/train.py --epochs 12 --out outputs/run1` (seed 42, same
+  recipe as Notebook 03); the run reproduces the headline numbers.
 
 ## Results (test splits, never used for training or selection)
 
