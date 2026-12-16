@@ -94,6 +94,17 @@ python src/train.py --epochs 12 --out outputs/run1
 python src/train.py --epochs 12 --split grouped --out outputs/run_grouped
 ```
 
+## Limits
+
+- One steel, one lab, one imaging setup (UHCSDB). No claim for other steels or microscopes.
+- Single training run (seed 42); no repeats, so no confidence interval is reported.
+- Test n = 145 (stratified) and n = 108 (grouped). The two smallest classes
+  have only 27 and 36 images in total, so their per-class scores rest on a few
+  test images and are noisy.
+- The stratified split probably overstates new-condition performance; use the grouped result for that.
+- Trained weights are not stored in the repo. Data is not stored either (CC BY 3.0 US, download from NIST).
+- Labels come from the dataset authors; they were not re-checked here.
+
 ## Citation
 
 If you use the UHCSDB data, cite DeCost et al. 2017 (DOI above) and Hecht et
