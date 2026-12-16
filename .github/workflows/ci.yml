@@ -1,0 +1,17 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  syntax:
+    name: Source compiles
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      # shortcut: no unit tests; training needs torch and the NIST data. Add tests when a small fixture exists.
+      - run: python -m compileall -q src build_notebooks.py
