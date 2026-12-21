@@ -110,3 +110,22 @@ python src/train.py --epochs 12 --split grouped --out outputs/run_grouped
 If you use the UHCSDB data, cite DeCost et al. 2017 (DOI above) and Hecht et
 al. 2017 (NIST Materials Data Repository, handle 11256/940), per the CC BY
 3.0 US license.
+
+## Results at a glance
+
+Journal-style figures (174 mm double column for the matrices and the per-class chart, 84 mm single column for the rest; Times-like serif 7 pt; Okabe-Ito colours), one per file. PNG 600 dpi in `figures/png/`, vector PDF in `figures/pdf/`. Rebuild with `python figures/make_figures.py` (needs numpy, pandas, scikit-learn, matplotlib). The script recomputes accuracy and macro-F1 from `outputs/*/test_predictions.csv` and asserts them against `summary.json` and the numbers in this README.
+
+| Figure | Caption (n, protocol) | Reading |
+| --- | --- | --- |
+| `fig01_confusion_stratified` | ResNet18, stratified test split, n = 145. Counts in cells, colour = fraction of the true class. | 24 of 145 images are wrong. Spheroidite is mixed most with Widmanstätten (4 + 3). |
+| `fig02_confusion_grouped` | Same model recipe, grouped split (annealing conditions held out), n = 108. | Widmanstätten is mostly called spheroidite (3 of 6), and 4 carbide-network images are called spheroidite. There is no martensite / bainite in this test set. |
+| `fig03_f1_per_class` | Per-class F1 on both test splits. | Widmanstätten drops from 0.64 to 0.40. Pearlite + Widmanstätten stays at 0.50 (n = 4 and n = 3 images). |
+| `fig04_class_counts` | UHCSDB class counts, 961 micrographs (table in this README). | Spheroidite is 39% of the data. Two classes have fewer than 40 images. |
+| `fig05_validation_curve` | Validation macro-F1 per epoch, 12 epochs (val n = 144 and 128). | Both runs are noisy until epoch 6 and flat after epoch 9. |
+| `fig06_headline_metrics` | Test accuracy and macro-F1 for both protocols. | Accuracy rises (0.834 to 0.870) while macro-F1 falls (0.769 to 0.630). |
+
+Caveats:
+- One training run per protocol (seed 42), so there are no confidence intervals and no error bars. Class sizes in the test sets are small (4 to 6 images for the rarest classes).
+- The grouped macro-F1 of 0.630 only reproduces when the 7th class (martensite / bainite, absent from the test set but predicted once) is counted with F1 = 0 (the six present classes average 0.735 on their own). The text above says it "covers 6 classes". `fig03` leaves that class out of the grouped bars. Please check which convention is intended.
+- `fig04` uses the class table printed above, because the micrographs and the SQLite file are not in the repo.
+- No image samples are drawn: the micrographs are not in the repo.
