@@ -14,10 +14,10 @@ treatments the model has never seen.
 
 **UHCSDB — Ultrahigh Carbon Steel Micrograph DataBase** (Hecht et al. 2017;
 DeCost et al., *Integr. Mater. Manuf. Innov.* 6, 197–205, 2017,
-DOI 10.1007/s40192-017-0097-0). 961 SEM micrographs (645×522 px, grayscale)
+DOI 10.1007/s40192-017-0097-0). 961 SEM micrographs (645×522 px, grayscale, as recorded in `data/README.md`; **UNVERIFIED** here: the NIST site was unreachable on 2026-12-21, and the Zenodo masked copies are 645×482 px)
 of a single commercial ultrahigh-carbon steel under varied heat treatments,
 from the NIST Materials Data Repository
-(https://materialsdata.nist.gov/handle/11256/940). **License: CC BY 3.0 US**
+(https://materialsdata.nist.gov/handle/11256/940). **License: CC BY 3.0 US as recorded when the data was downloaded; the exact CC version is UNVERIFIED** (NIST unreachable on 2026-12-21; the dataset authors' GitHub README says only "a Creative Commons license")
 — attribution required. The data itself is **not** in this repo; notebook 01
 shows how to download it from NIST.
 
@@ -31,8 +31,9 @@ shows how to download it from NIST.
 | Pearlite + Widmanstätten | 27 |
 | Martensite / bainite | 36 |
 
-598 of the 961 images also carry an annealing schedule (temperature, time,
+All 961 images carry a label: `src/load_data.py` reads `micrograph.primary_microconstituent` from `microstructures.sqlite`, asserts every row maps to one of the 7 classes, and the three splits sum to 961 (`outputs/*/summary.json`). 598 of the 961 images also carry an annealing schedule (temperature, time,
 quench medium), which enables the grouped-split honesty check in notebook 04.
+The public Kaggle mirror `safi842/highcarbon-micrographs` labels only 598 images (its labels file has 6 classes and no martensite); that is a partial copy and is **not** what this project uses.
 
 ## Results
 

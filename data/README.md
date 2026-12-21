@@ -48,3 +48,7 @@ martensite/bainite 36).
 Download the two files from the NIST item page above ("View/Open" list) or
 from the archived URLs, then run `python -m src.load_data` from the repo root
 to confirm the label table loads.
+
+## Review note (2026-12-21)
+
+The image size (645x522), the CC BY 3.0 US version and the class counts above were recorded from the local NIST download. They were NOT re-checked on 2026-12-21 because NIST was unreachable: treat them as UNVERIFIED there. Other copies disagree on size: the Kaggle mirror safi842/highcarbon-micrographs has cropped 645x481 files and labels only 598 images; the Zenodo masked set (10.5281/zenodo.24402746) has 645x482 images.
