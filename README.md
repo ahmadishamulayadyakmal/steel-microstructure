@@ -57,7 +57,7 @@ set is dominated by the two easy majority classes; macro-F1 falls, with
 Widmanstätten dropping 0.64 → 0.40. New heat treatments remain the hard case —
 the model partly recognises annealing conditions, not only microstructure.
 The grouped test set contains no martensite / bainite images, so its
-macro-F1 covers 6 classes. The most common confusion overall is
+macro-F1 averages over all 7 classes (martensite / bainite scored F1 = 0). The most common confusion overall is
 spheroidite ↔ Widmanstätten (7 of 24 test errors).
 
 ## Notebooks
@@ -126,6 +126,6 @@ Journal-style figures (174 mm double column for the matrices and the per-class c
 
 Caveats:
 - One training run per protocol (seed 42), so there are no confidence intervals and no error bars. Class sizes in the test sets are small (4 to 6 images for the rarest classes).
-- The grouped macro-F1 of 0.630 only reproduces when the 7th class (martensite / bainite, absent from the test set but predicted once) is counted with F1 = 0 (the six present classes average 0.735 on their own). The text above says it "covers 6 classes". `fig03` leaves that class out of the grouped bars. Please check which convention is intended.
+- Grouped macro-F1 0.630 averages over 7 classes (martensite / bainite scored F1 = 0); the 6 present classes alone give 0.735. `fig03` shows only the 6 present classes.
 - `fig04` uses the class table printed above, because the micrographs and the SQLite file are not in the repo.
 - No image samples are drawn: the micrographs are not in the repo.
