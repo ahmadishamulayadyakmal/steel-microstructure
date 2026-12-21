@@ -1,0 +1,47 @@
+{
+ "md5": "752621568e498bc608a1ccb4bb00a7d5",
+ "zip_bytes": 207509282,
+ "n_files": 1100,
+ "files_head": [
+  "UHCS/test/images/A_micrograph1006.tif",
+  "UHCS/test/images/A_micrograph1032.png",
+  "UHCS/test/images/A_micrograph1033.tif",
+  "UHCS/test/images/A_micrograph1045.png",
+  "UHCS/test/images/A_micrograph1068.tif",
+  "UHCS/test/images/A_micrograph1120.tif",
+  "UHCS/test/images/A_micrograph1127.tif",
+  "UHCS/test/images/A_micrograph1136.tif",
+  "UHCS/test/images/A_micrograph1140.png",
+  "UHCS/test/images/A_micrograph1201.tif",
+  "UHCS/test/images/A_micrograph1202.tif",
+  "UHCS/test/images/A_micrograph1295.png",
+  "UHCS/test/images/A_micrograph1329.tif",
+  "UHCS/test/images/A_micrograph1331.tif",
+  "UHCS/test/images/A_micrograph1337.tif",
+  "UHCS/test/images/A_micrograph135.tif",
+  "UHCS/test/images/A_micrograph1440.tif",
+  "UHCS/test/images/A_micrograph1521.tif",
+  "UHCS/test/images/A_micrograph1525.tif",
+  "UHCS/test/images/A_micrograph1555.tif",
+  "UHCS/test/images/A_micrograph1611.tif",
+  "UHCS/test/images/A_micrograph1693.tif",
+  "UHCS/test/images/A_micrograph1694.tif",
+  "UHCS/test/images/A_micrograph177.png",
+  "UHCS/test/images/A_micrograph205.tif",
+  "UHCS/test/images/A_micrograph248.tif",
+  "UHCS/test/images/A_micrograph319.png",
+  "UHCS/test/images/A_micrograph32.tif",
+  "UHCS/test/images/A_micrograph330.tif",
+  "UHCS/test/images/A_micrograph402.tif"
+ ],
+ "extensions": {
+  ".tif": 1032,
+  ".png": 68
+ },
+ "dirs": {
+  "UHCS/test": 224,
+  "UHCS/train": 822,
+  "UHCS/val": 54
+ },
+ "files_all_nonimage": []
+}
