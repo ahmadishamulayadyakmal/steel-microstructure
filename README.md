@@ -31,7 +31,7 @@ shows how to download it from NIST.
 | Pearlite + Widmanstätten | 27 |
 | Martensite / bainite | 36 |
 
-All 961 images carry a label: `src/load_data.py` reads `micrograph.primary_microconstituent` from `microstructures.sqlite`, asserts every row maps to one of the 7 classes, and the three splits sum to 961 (`outputs/*/summary.json`). 598 of the 961 images also carry an annealing schedule (temperature, time,
+All 961 images carry a label (from the code and the committed run outputs; not re-checked against NIST on 2026-12-21, because the site and the sqlite were unavailable): `src/load_data.py` reads `micrograph.primary_microconstituent` from `microstructures.sqlite`, asserts every row maps to one of the 7 classes, and the three splits sum to 961 (`outputs/*/summary.json`). 598 of the 961 images also carry an annealing schedule (temperature, time,
 quench medium), which enables the grouped-split honesty check in notebook 04.
 The public Kaggle mirror `safi842/highcarbon-micrographs` labels only 598 images (its labels file has 6 classes and no martensite); that is a partial copy and is **not** what this project uses.
 
