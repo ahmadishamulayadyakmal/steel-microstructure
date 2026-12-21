@@ -1,0 +1,23 @@
+{
+ "resnet34": {
+  "encoder": "resnet34",
+  "seed": 0,
+  "best_val_miou": 0.7443331803194083,
+  "best_epoch": 38,
+  "epochs": 40
+ },
+ "efficientnet-b0": {
+  "encoder": "efficientnet-b0",
+  "seed": 0,
+  "best_val_miou": 0.7392557113105767,
+  "best_epoch": 38,
+  "epochs": 40
+ },
+ "resnet50": {
+  "encoder": "resnet50",
+  "seed": 0,
+  "best_val_miou": 0.7576909042590284,
+  "best_epoch": 35,
+  "epochs": 40
+ }
+}
