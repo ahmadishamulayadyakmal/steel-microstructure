@@ -122,7 +122,7 @@ Journal-style figures (174 mm double column for the matrices and the per-class c
 | `fig03_f1_per_class` | Per-class F1 on both test splits. | Widmanstätten drops from 0.64 to 0.40. Pearlite + Widmanstätten stays at 0.50 (n = 4 and n = 3 images). |
 | `fig04_class_counts` | UHCSDB class counts, 961 micrographs (table in this README). | Spheroidite is 39% of the data. Two classes have fewer than 40 images. |
 | `fig05_validation_curve` | Validation macro-F1 per epoch, 12 epochs (val n = 144 and 128). | Both runs are noisy until epoch 6 and flat after epoch 9. |
-| `fig06_headline_metrics` | Test accuracy and macro-F1 for both protocols. | Accuracy rises (0.834 to 0.870) while macro-F1 falls (0.769 to 0.630). |
+| `fig06_headline_metrics` | Test accuracy and macro-F1 for both protocols. | Accuracy rises (0.834 to 0.870) while macro-F1 falls (0.769 to 0.630). Note: the grouped macro-F1 0.630 averages over 7 classes (martensite / bainite scored F1 = 0). |
 
 Caveats:
 - One training run per protocol (seed 42), so there are no confidence intervals and no error bars. Class sizes in the test sets are small (4 to 6 images for the rarest classes).
