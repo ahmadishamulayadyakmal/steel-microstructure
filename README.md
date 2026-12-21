@@ -130,3 +130,42 @@ Caveats:
 - Grouped macro-F1 0.630 averages over 7 classes (martensite / bainite scored F1 = 0); the 6 present classes alone give 0.735. `fig03` shows only the 6 present classes.
 - `fig04` uses the class table printed above, because the micrographs and the SQLite file are not in the repo.
 - No image samples are drawn: the micrographs are not in the repo.
+
+## Segmentation (Zenodo UHCS masks)
+
+A second, separate task: label every pixel of a micrograph. This uses a different data copy from the classification above, so its numbers must not be compared with the F1 scores.
+
+**Dataset.** Zenodo record 10.5281/zenodo.24402746 (version 1.1, "Microscopy image segmentation datasets with mask annotations", WUT-AI-AI4Mat, CC-BY-4.0), file `UHCS.zip` (207,509,282 bytes, md5 `752621568e498bc608a1ccb4bb00a7d5`, checked by `src/seg_inspect.py`). It holds 550 image-mask pairs derived from UHCSDB (DeCost et al. 2017). Images are 645×482 px (434 stored as grayscale, 116 as RGB); masks are 8-bit with pixel values 0 to 6 (`results/segmentation/mask_stats.json`). **The meaning of each value is not documented** in the record or its README ("per dataset label scheme"), so classes are named only `c0` to `c6` here. No other source was mixed in.
+
+**Split.** The official folders only: 411 train, 27 val, 112 test. Encoder, epoch and checkpoint were chosen on val. The test set was scored once per seed.
+
+**Method.** U-Net (`segmentation_models_pytorch`) with an ImageNet-pretrained encoder, loss = cross-entropy + Dice, AdamW, one-cycle LR 3e-4, 40 epochs, random 384 px crops, 90° rotations, flips, brightness/contrast jitter, mixed precision on a Colab T4. Inference on the full image with horizontal-flip averaging. Encoders compared on val with seed 0 (`encoder_comparison_val.json`): ResNet34 0.744, EfficientNet-B0 0.739, ResNet50 0.758 val mIoU. ResNet50 was kept and trained with seeds 0, 1, 2.
+
+**Metric.** IoU of a class = TP / (TP + FP + FN), with pixel counts summed over the whole test set (not averaged per image). mIoU = mean over classes. A class present in fewer than 10 test images is reported as not estimable.
+
+**Results (test, n = 112 images, mean ± std over 3 seeds, from `results/segmentation/test_summary.json`).**
+
+| Model | mIoU (7 values) | mIoU (c0-c5, estimable) |
+|---|---:|---:|
+| Majority value (c0 for every pixel) | 0.087 | 0.101 |
+| U-Net ResNet50 | 0.705 ± 0.009 | 0.697 ± 0.004 |
+
+| Value | Test images with it | Test pixel share | IoU (mean ± std) |
+|---|---:|---:|---:|
+| c0 | 112 | 60.6% | 0.861 ± 0.005 |
+| c1 | 53 | 5.4% | 0.682 ± 0.008 |
+| c2 | 53 | 6.3% | 0.888 ± 0.004 |
+| c3 | 49 | 1.5% | 0.483 ± 0.010 |
+| c4 | 29 | 19.8% | 0.785 ± 0.007 |
+| c5 | 23 | 3.8% | 0.485 ± 0.006 |
+| c6 | 7 | 2.6% | not estimable (0.752 ± 0.049, 7 images) |
+
+Per-seed rows are in `test_per_seed.csv`; `python src/seg_verify.py` recomputes every IoU from the saved test confusion matrices (`final_resnet50_s*_test_confusion.npy`). Code: `src/seg_inspect.py`, `src/seg_stats.py`, `src/seg_train.py`; notebook `notebooks/05_segmentation_zenodo_uhcs.ipynb`. Weights are not stored.
+
+**Not validated.**
+- One steel family (ultrahigh-carbon steel), one lab, one imaging setup.
+- Mask origin is unverified: the record says the masks were reviewed and supplemented by the depositor; who drew them and how is not stated.
+- The meaning of mask values 0 to 6 is unverified.
+- Only 27 val images guided all choices; c6 appears in 1 val image.
+- No plant data, no other microscope, no other steel.
+- Overlap between these 550 images and the classification test splits above was not checked.
